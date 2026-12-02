@@ -1,0 +1,30 @@
+name: Website or documentation problem
+description: Report a reproducible problem with the WildCat Studio website or its documentation.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Remove secrets and personal information. See [Security](https://github.com/djacidfx/wildcatstudio.us/blob/main/SECURITY.md) for suspected vulnerabilities and [Support](https://wildcatstudio.us/support/) for separate products.
+  - type: input
+    id: url
+    attributes:
+      label: Affected page or file
+      placeholder: https://wildcatstudio.us/
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, device or assistive technology

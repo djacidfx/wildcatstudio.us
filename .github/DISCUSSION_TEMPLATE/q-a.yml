@@ -1,0 +1,12 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Posts here are public** and search engines may index them. Please leave out email addresses, phone numbers, other personal details, passwords, license keys and payment information. Report security vulnerabilities through the [private reporting form](https://github.com/djacidfx/wildcatstudio.us/security/advisories/new), not here.
+  - type: textarea
+    id: message
+    attributes:
+      label: What is your question?
+      description: Include what you tried, what you expected and what happened.
+    validations:
+      required: true

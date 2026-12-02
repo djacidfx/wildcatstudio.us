@@ -1,0 +1,21 @@
+name: Website or documentation improvement
+description: Suggest a focused change to the WildCat Studio website or its documentation.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For broad ideas, use [Discussions](https://github.com/djacidfx/wildcatstudio.us/discussions). Use the [studio support directory](https://wildcatstudio.us/support/) for requests about separate products.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Describe the visitor or reader need and the pages involved.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: Explain how the change would help.
+    validations:
+      required: true
